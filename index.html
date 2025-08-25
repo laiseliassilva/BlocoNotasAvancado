@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bloco de Notas Avançado</title>
+ <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <div class="header">
+        <img src="images.jpg" alt="Logo" class="logo">
+      </div>
+    <h1>Bloco de Notas Avançado</h1>
+    <p class="sub">
+      Suas anotações são salvas automaticamente. A <strong>Anotação Permanente</strong> fica salva para sempre,
+      e o <strong>Rascunho</strong> apenas nesta sessão.
+    </p>
+
+    <section class="card">
+      <div class="grid">
+        <!-- Permanente / localStorage -->
+        <div class="area">
+          <h3>Anotação Permanente <small style="color:var(--muted)">(salva no localStorage)</small></h3>
+          <textarea id="txtPermanente" placeholder="Digite sua anotação permanente..."></textarea>
+          <div class="area-row">
+            <span id="countPerm">0 caracteres</span>
+            <button class="btn-ghost" id="limparPerm" type="button">Limpar</button>
+          </div>
+        </div>
+
+        <!-- Rascunho / sessionStorage -->
+        <div class="area">
+          <h3>Rascunho da Sessão <small style="color:var(--muted)">(salvo no sessionStorage)</small></h3>
+          <textarea id="txtRascunho" placeholder="Este texto será perdido se fechar a aba..."></textarea>
+          <div class="area-row">
+            <span id="countRasc">0 caracteres</span>
+            <button class="btn-ghost" id="limparRasc" type="button">Limpar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-actions">
+        <button class="btn" id="exportar" type="button">Exportar Anotação Permanente (.txt)</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
